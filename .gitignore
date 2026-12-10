@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS files
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary Word files
+~$*
+
+# Local report files
+HW3_Threat_Modeling_Report.docx
+HW3_Threat_Modeling_Report.pdf

@@ -1,0 +1,36 @@
+host,reference,status,reason
+H01,CVE-2021-41773,excluded,File disclosure; CGI execution configuration unknown
+H03,CVE-2021-26855,excluded,SSRF; no host-control chain established
+H04,CVE-2019-11510,excluded,File disclosure; credential validity and session access unknown
+H05,CVE-2011-2523,modeled,1 transitions
+H07,CVE-2017-0144,modeled,6 transitions
+H08,CVE-2019-0708,modeled,8 transitions
+H09,CVE-2021-4034,modeled,1 transitions
+H10,CVE-2021-34527,modeled,1 transitions
+H11,CVE-2021-3156,modeled,1 transitions
+H12,MC1,modeled,0 transitions
+H13,CVE-2020-1472,modeled,14 transitions
+H14,CVE-2017-7494,modeled,12 transitions
+H15,CVE-2022-26134,modeled,14 transitions
+H16,CVE-2021-22205,modeled,22 transitions
+H17,CVE-2017-5638,modeled,14 transitions
+H18,CVE-2022-0847,modeled,1 transitions
+H19,CVE-2021-44228,modeled,12 transitions
+H20,CVE-2012-2122,excluded,Database authentication bypass; affected build conditions unknown
+H20,CVE-2016-5195,modeled,1 transitions
+H21,CVE-2021-4034,modeled,1 transitions
+H23,CVE-2022-22965,modeled,0 transitions
+H24,CVE-2018-7600,modeled,0 transitions
+H25,CVE-2021-3156,modeled,1 transitions
+H26,CVE-2018-15473,excluded,Username enumeration only
+H26,MC2,modeled,12 transitions
+H27,CVE-2021-43798,excluded,File disclosure; no host-control chain established
+H18,T1,modeled,Compatible service; credential access assumed
+H20,T2,excluded,No compatible declared reachable service
+H21,T3,excluded,No compatible declared reachable service
+H17,T4,excluded,No compatible declared reachable service
+H16,T5,modeled,Compatible service; credential access assumed
+H13,T6,modeled,Compatible service; credential access assumed
+H14,T7,excluded,No compatible declared reachable service
+H26,T8,excluded,No compatible declared reachable service
+H20,T9,modeled,Compatible service; credential access assumed

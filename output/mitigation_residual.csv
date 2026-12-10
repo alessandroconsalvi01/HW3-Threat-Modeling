@@ -1,0 +1,661 @@
+method,budget,threat,category,direct_controls,treatment,note
+greedy,74010,TH001,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH002,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH003,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH004,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH005,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH006,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH007,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH008,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH009,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH010,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH011,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH012,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH013,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH014,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH015,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH016,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH017,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH018,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH019,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH020,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH021,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH022,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH023,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH024,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH025,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH026,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH027,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH028,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH029,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH030,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH031,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH032,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH033,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH034,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH035,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH036,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH037,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH038,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH039,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH040,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH041,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH042,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH043,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH044,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH045,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH046,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH047,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH048,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH049,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH050,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH051,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH052,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH053,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH054,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH055,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH056,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH057,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH058,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH059,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH060,E,M07,reduce: verify patch effectiveness,Direct evidence only; indirect coverage not established
+greedy,74010,TH061,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH062,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH063,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH064,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH065,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH066,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH067,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH068,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH069,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH070,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH071,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH072,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH073,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH074,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH075,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH076,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH077,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH078,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH079,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH080,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH081,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH082,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH083,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH084,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH085,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH086,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH087,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH088,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH089,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH090,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH091,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH092,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH093,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH094,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH095,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH096,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH097,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH098,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH099,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH100,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH101,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH102,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH103,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,74010,TH104,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH105,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,74010,TH106,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH107,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH108,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH109,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH110,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH111,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH112,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH113,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH114,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH115,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH116,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH117,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH118,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH119,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH120,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH121,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH122,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH123,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH124,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH125,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH126,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH127,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH128,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH129,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH130,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH131,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH132,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,74010,TH133,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH134,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH135,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH136,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH137,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH138,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,74010,TH139,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH140,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH141,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH142,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH143,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH144,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH145,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH146,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH147,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH148,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,74010,TH149,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,74010,TH150,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH151,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH152,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH153,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH154,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH155,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH156,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH157,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,74010,TH158,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,74010,TH159,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,74010,TH160,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH161,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,74010,TH162,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,74010,TH163,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,74010,TH164,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,74010,TH165,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH001,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH002,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH003,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH004,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH005,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH006,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH007,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH008,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH009,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH010,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH011,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH012,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH013,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH014,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH015,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH016,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH017,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH018,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH019,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH020,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH021,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH022,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH023,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH024,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH025,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH026,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH027,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH028,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH029,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH030,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH031,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH032,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH033,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH034,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH035,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH036,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH037,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH038,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH039,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH040,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH041,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH042,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH043,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH044,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH045,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH046,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH047,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH048,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH049,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH050,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH051,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH052,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH053,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH054,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH055,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH056,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH057,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH058,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH059,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH060,E,M07,reduce: verify patch effectiveness,Direct evidence only; indirect coverage not established
+exact,74010,TH061,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH062,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH063,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH064,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH065,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH066,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH067,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH068,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH069,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH070,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH071,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH072,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH073,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH074,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH075,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH076,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH077,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH078,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH079,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH080,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH081,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH082,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH083,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH084,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH085,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH086,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH087,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH088,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH089,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH090,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH091,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH092,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH093,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH094,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH095,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH096,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH097,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH098,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH099,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH100,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH101,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH102,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH103,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,74010,TH104,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH105,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,74010,TH106,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH107,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH108,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH109,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH110,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH111,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH112,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH113,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH114,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH115,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH116,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH117,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH118,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH119,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH120,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH121,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH122,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH123,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH124,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH125,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH126,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH127,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH128,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH129,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH130,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH131,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH132,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,74010,TH133,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH134,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH135,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH136,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH137,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH138,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,74010,TH139,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH140,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH141,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH142,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH143,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH144,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH145,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH146,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH147,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH148,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,74010,TH149,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,74010,TH150,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH151,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH152,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH153,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH154,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH155,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH156,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH157,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,74010,TH158,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,74010,TH159,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,74010,TH160,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH161,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,74010,TH162,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,74010,TH163,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,74010,TH164,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,74010,TH165,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH001,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH002,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH003,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH004,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH005,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH006,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH007,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH008,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH009,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH010,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH011,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH012,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH013,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH014,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH015,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH016,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH017,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH018,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH019,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH020,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH021,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH022,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH023,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH024,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH025,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH026,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH027,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH028,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH029,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH030,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH031,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH032,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH033,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH034,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH035,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH036,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH037,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH038,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH039,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH040,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH041,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH042,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH043,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH044,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH045,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH046,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH047,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH048,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH049,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH050,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH051,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH052,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH053,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH054,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH055,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH056,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH057,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH058,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH059,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH060,E,M07,reduce: verify patch effectiveness,Direct evidence only; indirect coverage not established
+greedy,148020,TH061,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH062,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH063,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH064,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH065,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH066,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH067,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH068,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH069,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH070,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH071,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH072,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH073,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH074,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH075,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH076,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH077,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH078,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH079,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH080,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH081,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH082,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH083,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH084,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH085,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH086,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH087,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH088,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH089,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH090,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH091,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH092,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH093,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH094,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH095,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH096,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH097,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH098,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH099,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH100,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH101,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH102,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH103,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,148020,TH104,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH105,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,148020,TH106,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH107,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH108,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH109,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH110,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH111,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH112,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH113,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH114,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH115,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH116,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH117,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH118,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH119,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH120,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH121,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH122,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH123,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH124,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH125,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH126,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH127,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH128,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH129,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH130,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH131,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH132,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+greedy,148020,TH133,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH134,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH135,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH136,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH137,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH138,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,148020,TH139,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH140,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH141,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH142,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH143,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH144,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH145,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH146,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH147,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH148,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,148020,TH149,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,148020,TH150,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH151,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH152,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH153,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH154,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH155,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH156,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH157,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+greedy,148020,TH158,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,148020,TH159,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,148020,TH160,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH161,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+greedy,148020,TH162,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+greedy,148020,TH163,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+greedy,148020,TH164,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+greedy,148020,TH165,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH001,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH002,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH003,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH004,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH005,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH006,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH007,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH008,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH009,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH010,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH011,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH012,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH013,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH014,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH015,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH016,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH017,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH018,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH019,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH020,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH021,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH022,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH023,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH024,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH025,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH026,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH027,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH028,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH029,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH030,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH031,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH032,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH033,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH034,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH035,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH036,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH037,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH038,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH039,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH040,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH041,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH042,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH043,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH044,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH045,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH046,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH047,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH048,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH049,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH050,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH051,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH052,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH053,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH054,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH055,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH056,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH057,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH058,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH059,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH060,E,M07,reduce: verify patch effectiveness,Direct evidence only; indirect coverage not established
+exact,148020,TH061,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH062,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH063,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH064,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH065,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH066,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH067,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH068,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH069,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH070,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH071,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH072,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH073,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH074,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH075,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH076,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH077,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH078,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH079,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH080,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH081,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH082,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH083,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH084,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH085,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH086,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH087,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH088,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH089,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH090,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH091,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH092,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH093,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH094,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH095,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH096,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH097,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH098,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH099,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH100,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH101,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH102,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH103,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,148020,TH104,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH105,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,148020,TH106,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH107,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH108,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH109,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH110,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH111,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH112,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH113,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH114,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH115,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH116,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH117,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH118,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH119,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH120,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH121,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH122,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH123,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH124,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH125,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH126,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH127,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH128,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH129,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH130,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH131,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH132,E,,reduce: patch affected services and restrict privileges,Direct evidence only; indirect coverage not established
+exact,148020,TH133,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH134,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH135,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH136,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH137,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH138,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,148020,TH139,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH140,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH141,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH142,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH143,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH144,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH145,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH146,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH147,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH148,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,148020,TH149,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,148020,TH150,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH151,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH152,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH153,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH154,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH155,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH156,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH157,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established
+exact,148020,TH158,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,148020,TH159,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,148020,TH160,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH161,S,,"reduce: verify identity, MFA and credential controls",Direct evidence only; indirect coverage not established
+exact,148020,TH162,R,,reduce: retain protected audit logs and accountability,Direct evidence only; indirect coverage not established
+exact,148020,TH163,D,,"reduce: validate rate limits, capacity and recovery",Direct evidence only; indirect coverage not established
+exact,148020,TH164,I,,reduce: enforce least privilege and encryption,Direct evidence only; indirect coverage not established
+exact,148020,TH165,T,,reduce: restrict write access and verify integrity,Direct evidence only; indirect coverage not established

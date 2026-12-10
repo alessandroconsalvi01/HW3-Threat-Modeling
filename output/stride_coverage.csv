@@ -1,0 +1,38 @@
+type,element,covered,note
+Process,H01 web-shop,True,Candidate present
+Process,H02 dns,True,Candidate present
+Process,H03 mail-gw,True,Candidate present
+Process,H04 vpn-gw,True,Candidate present
+Process,H05 ftp-partners,True,Candidate present
+Process,H06 reverse-proxy,True,Candidate present
+Process,H07 ws-reception,True,Candidate present
+Process,H08 ws-finance,True,Candidate present
+Process,H09 ws-engineer,True,Candidate present
+Process,H10 ws-hr,True,Candidate present
+Process,H11 ws-admin,True,Candidate present
+Process,H12 printer-floor2,False,No direct process candidate under current rules
+Process,H13 dc01,True,Candidate present
+Process,H14 fileserver,True,Candidate present
+Process,H15 wiki,True,Candidate present
+Process,H16 gitlab,True,Candidate present
+Process,H17 app-server,True,Candidate present
+Process,H18 backup,True,Candidate present
+Process,H19 log-server,True,Candidate present
+Process,H20 db-customers,True,Candidate present
+Process,H21 db-finance,True,Candidate present
+Process,H22 db-hr,True,Candidate present
+Process,H23 dev-ws1,False,No direct process candidate under current rules
+Process,H24 test-cms,False,No direct process candidate under current rules
+Process,H25 ci-runner,True,Candidate present
+Process,H26 jump-host,True,Candidate present
+Process,H27 monitoring,True,Candidate present
+Flow,F1 ext-customer -> H01,True,Candidate present
+Flow,F2 H01 -> H17,True,Candidate present
+Flow,F3 H17 -> H20,True,Candidate present
+Flow,F4 H17 -> H21,True,Candidate present
+Flow,F5 H18 -> H20,False,Logical flow not supported by modeled service reachability
+Flow,F6 H18 -> H21,False,Logical flow not supported by modeled service reachability
+Flow,F7 H18 -> H22,False,Logical flow not supported by modeled service reachability
+Flow,F8 ext-partner -> H05,True,Candidate present
+Flow,F9 ext-employee -> H04,True,Candidate present
+Flow,F10 H19 -> H27,True,Candidate present

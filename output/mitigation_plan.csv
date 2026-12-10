@@ -1,0 +1,5 @@
+method,budget,selected,spent,risk,surviving_paths,subsets_checked
+greedy,74010,M07,3000,0,0,0
+exact,74010,M07,3000,0,0,39000
+greedy,148020,M07,3000,0,0,0
+exact,148020,M07,3000,0,0,182771

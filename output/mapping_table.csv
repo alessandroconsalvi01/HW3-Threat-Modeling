@@ -1,0 +1,186 @@
+cve,cwe,capec,technique,tactic,stride,status,reason
+CVE-2011-2523,CWE-78,CAPEC-108,,,,unmapped,No ATT&CK cross-reference
+CVE-2011-2523,CWE-78,CAPEC-15,,,,unmapped,No ATT&CK cross-reference
+CVE-2011-2523,CWE-78,CAPEC-43,,,,unmapped,No ATT&CK cross-reference
+CVE-2011-2523,CWE-78,CAPEC-6,,,,unmapped,No ATT&CK cross-reference
+CVE-2011-2523,CWE-78,CAPEC-88,,,,unmapped,No ATT&CK cross-reference
+CVE-2012-2122,CWE-287,CAPEC-114,T1548,privilege-escalation,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-115,T1548,privilege-escalation,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-151,,,,unmapped,No ATT&CK cross-reference
+CVE-2012-2122,CWE-287,CAPEC-194,,,,unmapped,No ATT&CK cross-reference
+CVE-2012-2122,CWE-287,CAPEC-22,,,,unmapped,No ATT&CK cross-reference
+CVE-2012-2122,CWE-287,CAPEC-57,T1040,credential-access,S,mapped,
+CVE-2012-2122,CWE-287,CAPEC-57,T1040,discovery,I,mapped,
+CVE-2012-2122,CWE-287,CAPEC-593,T1185,collection,I,mapped,
+CVE-2012-2122,CWE-287,CAPEC-593,T1550.001,lateral-movement,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-593,T1563,lateral-movement,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-593,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2012-2122,CWE-287,CAPEC-633,T1134,stealth,R,mapped,
+CVE-2012-2122,CWE-287,CAPEC-633,T1134,privilege-escalation,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-650,T1505.003,persistence,E,mapped,
+CVE-2012-2122,CWE-287,CAPEC-94,T1557,credential-access,S,mapped,
+CVE-2012-2122,CWE-287,CAPEC-94,T1557,collection,I,mapped,
+CVE-2012-2122,CWE-287,CAPEC-94,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2016-5195,CWE-362,CAPEC-26,,,,unmapped,No ATT&CK cross-reference
+CVE-2016-5195,CWE-362,CAPEC-29,,,,unmapped,No ATT&CK cross-reference
+CVE-2017-0144,,,,,,unmapped,No specific CWE in NVD
+CVE-2017-5638,CWE-755,,,,,unmapped,No direct CAPEC related weakness
+CVE-2017-7494,CWE-94,CAPEC-242,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2017-7494,CWE-94,CAPEC-35,T1027.006,stealth,R,mapped,
+CVE-2017-7494,CWE-94,CAPEC-35,T1027.009,stealth,R,mapped,
+CVE-2017-7494,CWE-94,CAPEC-35,T1564.009,stealth,R,mapped,
+CVE-2017-7494,CWE-94,CAPEC-77,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-15473,CWE-362,CAPEC-26,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-15473,CWE-362,CAPEC-29,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-10,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-101,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-104,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-108,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-109,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-110,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-120,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-13,T1562.003,,,unmapped,"Technique absent, retired or without tactic"
+CVE-2018-7600,CWE-20,CAPEC-13,T1574.006,stealth,R,mapped,
+CVE-2018-7600,CWE-20,CAPEC-13,T1574.006,execution,E,mapped,
+CVE-2018-7600,CWE-20,CAPEC-13,T1574.007,stealth,R,mapped,
+CVE-2018-7600,CWE-20,CAPEC-13,T1574.007,execution,E,mapped,
+CVE-2018-7600,CWE-20,CAPEC-135,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-136,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-14,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-153,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-182,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-209,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-22,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-23,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-230,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-231,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-24,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-250,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-261,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-267,T1027,stealth,R,mapped,
+CVE-2018-7600,CWE-20,CAPEC-28,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-3,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-31,T1539,credential-access,S,mapped,
+CVE-2018-7600,CWE-20,CAPEC-42,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-43,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-45,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-46,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-47,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-473,T1036.001,stealth,R,mapped,
+CVE-2018-7600,CWE-20,CAPEC-473,T1553.002,defense-impairment,T;D,mapped,
+CVE-2018-7600,CWE-20,CAPEC-52,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-53,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-588,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-63,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-64,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-664,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-67,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-7,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-71,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-72,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-73,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-78,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-79,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-8,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-80,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-81,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-83,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2018-7600,CWE-20,CAPEC-85,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-88,,,,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,CWE-20,CAPEC-9,,,,unmapped,No ATT&CK cross-reference
+CVE-2019-0708,CWE-416,,,,,unmapped,No direct CAPEC related weakness
+CVE-2019-11510,CWE-22,CAPEC-126,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2019-11510,CWE-22,CAPEC-64,,,,unmapped,No ATT&CK cross-reference
+CVE-2019-11510,CWE-22,CAPEC-76,,,,unmapped,No ATT&CK cross-reference
+CVE-2019-11510,CWE-22,CAPEC-78,,,,unmapped,No ATT&CK cross-reference
+CVE-2019-11510,CWE-22,CAPEC-79,,,,unmapped,No ATT&CK cross-reference
+CVE-2020-1472,,,,,,unmapped,No specific CWE in NVD
+CVE-2021-22205,CWE-94,CAPEC-242,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-22205,CWE-94,CAPEC-35,T1027.006,stealth,R,mapped,
+CVE-2021-22205,CWE-94,CAPEC-35,T1027.009,stealth,R,mapped,
+CVE-2021-22205,CWE-94,CAPEC-35,T1564.009,stealth,R,mapped,
+CVE-2021-22205,CWE-94,CAPEC-77,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-26855,CWE-918,CAPEC-664,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-3156,CWE-193,,,,,unmapped,No direct CAPEC related weakness
+CVE-2021-34527,,,,,,unmapped,No specific CWE in NVD
+CVE-2021-4034,CWE-125,CAPEC-540,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-4034,CWE-787,,,,,unmapped,No direct CAPEC related weakness
+CVE-2021-41773,CWE-22,CAPEC-126,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-41773,CWE-22,CAPEC-64,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-41773,CWE-22,CAPEC-76,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-41773,CWE-22,CAPEC-78,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-41773,CWE-22,CAPEC-79,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-43798,CWE-22,CAPEC-126,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-43798,CWE-22,CAPEC-64,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-43798,CWE-22,CAPEC-76,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-43798,CWE-22,CAPEC-78,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-43798,CWE-22,CAPEC-79,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-10,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-101,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-104,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-108,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-109,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-110,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-120,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-13,T1562.003,,,unmapped,"Technique absent, retired or without tactic"
+CVE-2021-44228,CWE-20,CAPEC-13,T1574.006,stealth,R,mapped,
+CVE-2021-44228,CWE-20,CAPEC-13,T1574.006,execution,E,mapped,
+CVE-2021-44228,CWE-20,CAPEC-13,T1574.007,stealth,R,mapped,
+CVE-2021-44228,CWE-20,CAPEC-13,T1574.007,execution,E,mapped,
+CVE-2021-44228,CWE-20,CAPEC-135,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-136,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-14,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-153,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-182,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-209,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-22,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-23,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-230,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-231,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-24,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-250,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-261,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-267,T1027,stealth,R,mapped,
+CVE-2021-44228,CWE-20,CAPEC-28,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-3,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-31,T1539,credential-access,S,mapped,
+CVE-2021-44228,CWE-20,CAPEC-42,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-43,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-45,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-46,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-47,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-473,T1036.001,stealth,R,mapped,
+CVE-2021-44228,CWE-20,CAPEC-473,T1553.002,defense-impairment,T;D,mapped,
+CVE-2021-44228,CWE-20,CAPEC-52,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-53,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-588,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-63,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-64,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-664,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-67,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-7,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-71,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-72,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-73,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-78,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-79,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-8,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-80,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-81,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-83,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-20,CAPEC-85,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-88,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-20,CAPEC-9,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-400,CAPEC-147,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-400,CAPEC-227,T1499,impact,T;D,mapped,
+CVE-2021-44228,CWE-400,CAPEC-492,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2021-44228,CWE-502,CAPEC-586,,,,unmapped,No ATT&CK cross-reference
+CVE-2021-44228,CWE-917,,,,,unmapped,No direct CAPEC related weakness
+CVE-2022-0847,CWE-665,CAPEC-26,,,,unmapped,No ATT&CK cross-reference
+CVE-2022-0847,CWE-665,CAPEC-29,,,,unmapped,No ATT&CK cross-reference
+CVE-2022-22965,CWE-94,CAPEC-242,,,,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'
+CVE-2022-22965,CWE-94,CAPEC-35,T1027.006,stealth,R,mapped,
+CVE-2022-22965,CWE-94,CAPEC-35,T1027.009,stealth,R,mapped,
+CVE-2022-22965,CWE-94,CAPEC-35,T1564.009,stealth,R,mapped,
+CVE-2022-22965,CWE-94,CAPEC-77,,,,unmapped,No ATT&CK cross-reference
+CVE-2022-26134,CWE-917,,,,,unmapped,No direct CAPEC related weakness

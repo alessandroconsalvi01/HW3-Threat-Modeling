@@ -1,0 +1,18 @@
+kind,reference,source,target,key,paths_broken
+vulnerability,CVE-2020-1472,,H13,,10
+edge,CVE-2021-34527,"('H10', 'user')","('H10', 'root')",0,5
+vulnerability,CVE-2021-34527,,H10,,5
+edge,MC2,"('H10', 'user')","('H26', 'user')",0,4
+edge,MC2,"('H10', 'root')","('H26', 'user')",0,4
+edge,CVE-2017-0144,"('H26', 'user')","('H07', 'root')",0,4
+edge,CVE-2019-0708,"('H26', 'user')","('H08', 'root')",0,4
+vulnerability,CVE-2017-0144,,H07,,4
+vulnerability,CVE-2019-0708,,H08,,4
+edge,CVE-2020-1472,"('H07', 'user')","('H13', 'root')",0,2
+edge,inheritance,"('H07', 'root')","('H07', 'user')",0,2
+edge,CVE-2020-1472,"('H07', 'root')","('H13', 'root')",0,2
+edge,CVE-2020-1472,"('H08', 'user')","('H13', 'root')",0,2
+edge,inheritance,"('H08', 'root')","('H08', 'user')",0,2
+edge,CVE-2020-1472,"('H08', 'root')","('H13', 'root')",0,2
+edge,CVE-2020-1472,"('H10', 'user')","('H13', 'root')",0,1
+edge,CVE-2020-1472,"('H10', 'root')","('H13', 'root')",0,1

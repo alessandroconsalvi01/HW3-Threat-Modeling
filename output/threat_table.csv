@@ -1,0 +1,166 @@
+id,element,STRIDE category,violated property,description,trust-boundary crossed,evidence,precondition
+TH001,H01 web-shop,D,Availability,Service disruption through excessive requests,Depends on source,H01 reachable services,Access to listening service; capacity limits unknown
+TH002,H01 web-shop,I,Confidentiality,Potential confidentiality violation associated with CVE-2021-41773 on https,corp-lan -> dmz; internet -> dmz,CVE-2021-41773,"Service reachable from internet, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH003,H01 store: catalogue,I,Confidentiality,Unauthorized reading of catalogue,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH004,H01 store: catalogue,T,Integrity,Unauthorized modification of catalogue,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH005,H01 store: catalogue,D,Availability,Loss of access of catalogue,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH006,H01 store: orders-cache,I,Confidentiality,Unauthorized reading of orders-cache,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH007,H01 store: orders-cache,T,Integrity,Unauthorized modification of orders-cache,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH008,H01 store: orders-cache,D,Availability,Loss of access of orders-cache,No,H01 data_assets,Host or data-store access with sufficient privileges
+TH009,H02 dns,D,Availability,Service disruption through excessive requests,Depends on source,H02 reachable services,Access to listening service; capacity limits unknown
+TH010,H02 store: zone-files,I,Confidentiality,Unauthorized reading of zone-files,No,H02 data_assets,Host or data-store access with sufficient privileges
+TH011,H02 store: zone-files,T,Integrity,Unauthorized modification of zone-files,No,H02 data_assets,Host or data-store access with sufficient privileges
+TH012,H02 store: zone-files,D,Availability,Loss of access of zone-files,No,H02 data_assets,Host or data-store access with sufficient privileges
+TH013,H03 mail-gw,D,Availability,Service disruption through excessive requests,Depends on source,H03 reachable services,Access to listening service; capacity limits unknown
+TH014,H03 mail-gw,I,Confidentiality,Potential confidentiality violation associated with CVE-2021-26855 on https,corp-lan -> dmz; internet -> dmz,CVE-2021-26855,"Service reachable from internet, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH015,H03 store: mailboxes,I,Confidentiality,Unauthorized reading of mailboxes,No,H03 data_assets,Host or data-store access with sufficient privileges
+TH016,H03 store: mailboxes,T,Integrity,Unauthorized modification of mailboxes,No,H03 data_assets,Host or data-store access with sufficient privileges
+TH017,H03 store: mailboxes,D,Availability,Loss of access of mailboxes,No,H03 data_assets,Host or data-store access with sufficient privileges
+TH018,H04 vpn-gw,D,Availability,Service disruption through excessive requests,Depends on source,H04 reachable services,Access to listening service; capacity limits unknown
+TH019,H04 vpn-gw,I,Confidentiality,Potential confidentiality violation associated with CVE-2019-11510 on https,corp-lan -> dmz; internet -> dmz,CVE-2019-11510,"Service reachable from internet, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH020,H04 store: vpn-credentials,I,Confidentiality,Unauthorized reading of vpn-credentials,No,H04 data_assets,Host or data-store access with sufficient privileges
+TH021,H04 store: vpn-credentials,T,Integrity,Unauthorized modification of vpn-credentials,No,H04 data_assets,Host or data-store access with sufficient privileges
+TH022,H04 store: vpn-credentials,D,Availability,Loss of access of vpn-credentials,No,H04 data_assets,Host or data-store access with sufficient privileges
+TH023,H05 ftp-partners,D,Availability,Service disruption through excessive requests,Depends on source,H05 reachable services,Access to listening service; capacity limits unknown
+TH024,H05 ftp-partners,E,Authorization,Potential authorization violation associated with CVE-2011-2523 on ftp,internet -> dmz,CVE-2011-2523,Service reachable from internet; exploit prerequisites require validation
+TH025,H05 store: partner-files,I,Confidentiality,Unauthorized reading of partner-files,No,H05 data_assets,Host or data-store access with sufficient privileges
+TH026,H05 store: partner-files,T,Integrity,Unauthorized modification of partner-files,No,H05 data_assets,Host or data-store access with sufficient privileges
+TH027,H05 store: partner-files,D,Availability,Loss of access of partner-files,No,H05 data_assets,Host or data-store access with sufficient privileges
+TH028,H06 reverse-proxy,D,Availability,Service disruption through excessive requests,Depends on source,H06 reachable services,Access to listening service; capacity limits unknown
+TH029,H07 ws-reception,D,Availability,Service disruption through excessive requests,Depends on source,H07 reachable services,Access to listening service; capacity limits unknown
+TH030,H07 ws-reception,E,Authorization,Potential authorization violation associated with CVE-2017-0144 on smb,dmz -> corp-lan; mgmt -> corp-lan,CVE-2017-0144,"Service reachable from H04, H26, H27; exploit prerequisites require validation"
+TH031,H07 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H07 data_assets,Host or data-store access with sufficient privileges
+TH032,H07 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H07 data_assets,Host or data-store access with sufficient privileges
+TH033,H07 store: user-files,D,Availability,Loss of access of user-files,No,H07 data_assets,Host or data-store access with sufficient privileges
+TH034,H08 ws-finance,D,Availability,Service disruption through excessive requests,Depends on source,H08 reachable services,Access to listening service; capacity limits unknown
+TH035,H08 ws-finance,E,Authorization,Potential authorization violation associated with CVE-2019-0708 on rdp,dmz -> corp-lan; mgmt -> corp-lan; server-lan -> corp-lan,CVE-2019-0708,"Service reachable from H04, H13, H26, H27; exploit prerequisites require validation"
+TH036,H08 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H08 data_assets,Host or data-store access with sufficient privileges
+TH037,H08 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H08 data_assets,Host or data-store access with sufficient privileges
+TH038,H08 store: user-files,D,Availability,Loss of access of user-files,No,H08 data_assets,Host or data-store access with sufficient privileges
+TH039,H09 ws-engineer,E,Authorization,Potential authorization violation associated with CVE-2021-4034 on polkit,No,CVE-2021-4034,Local foothold required
+TH040,H09 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H09 data_assets,Host or data-store access with sufficient privileges
+TH041,H09 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H09 data_assets,Host or data-store access with sufficient privileges
+TH042,H09 store: user-files,D,Availability,Loss of access of user-files,No,H09 data_assets,Host or data-store access with sufficient privileges
+TH043,H10 ws-hr,D,Availability,Service disruption through excessive requests,Depends on source,H10 reachable services,Access to listening service; capacity limits unknown
+TH044,H10 ws-hr,E,Authorization,Potential authorization violation associated with CVE-2021-34527 on spooler,dmz -> corp-lan; mgmt -> corp-lan,CVE-2021-34527,"Service reachable from H04, H26, H27; exploit prerequisites require validation"
+TH045,H10 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H10 data_assets,Host or data-store access with sufficient privileges
+TH046,H10 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H10 data_assets,Host or data-store access with sufficient privileges
+TH047,H10 store: user-files,D,Availability,Loss of access of user-files,No,H10 data_assets,Host or data-store access with sufficient privileges
+TH048,H11 ws-admin,D,Availability,Service disruption through excessive requests,Depends on source,H11 reachable services,Access to listening service; capacity limits unknown
+TH049,H11 ws-admin,E,Authorization,Potential authorization violation associated with CVE-2021-3156 on sudo,No,CVE-2021-3156,Local foothold required
+TH050,H11 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH051,H11 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH052,H11 store: user-files,D,Availability,Loss of access of user-files,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH053,H11 store: domain-admin-credentials-cached,I,Confidentiality,Unauthorized reading of domain-admin-credentials-cached,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH054,H11 store: domain-admin-credentials-cached,T,Integrity,Unauthorized modification of domain-admin-credentials-cached,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH055,H11 store: domain-admin-credentials-cached,D,Availability,Loss of access of domain-admin-credentials-cached,No,H11 data_assets,Host or data-store access with sufficient privileges
+TH056,H12 store: user-files,I,Confidentiality,Unauthorized reading of user-files,No,H12 data_assets,Host or data-store access with sufficient privileges
+TH057,H12 store: user-files,T,Integrity,Unauthorized modification of user-files,No,H12 data_assets,Host or data-store access with sufficient privileges
+TH058,H12 store: user-files,D,Availability,Loss of access of user-files,No,H12 data_assets,Host or data-store access with sufficient privileges
+TH059,H13 dc01,D,Availability,Service disruption through excessive requests,Depends on source,H13 reachable services,Access to listening service; capacity limits unknown
+TH060,H13 dc01,E,Authorization,Potential authorization violation associated with CVE-2020-1472 on netlogon,corp-lan -> server-lan; dmz -> server-lan,CVE-2020-1472,"Service reachable from H03, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH061,H13 store: ad-database,I,Confidentiality,Unauthorized reading of ad-database,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH062,H13 store: ad-database,T,Integrity,Unauthorized modification of ad-database,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH063,H13 store: ad-database,D,Availability,Loss of access of ad-database,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH064,H13 store: password-hashes,I,Confidentiality,Unauthorized reading of password-hashes,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH065,H13 store: password-hashes,T,Integrity,Unauthorized modification of password-hashes,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH066,H13 store: password-hashes,D,Availability,Loss of access of password-hashes,No,H13 data_assets,Host or data-store access with sufficient privileges
+TH067,H14 fileserver,D,Availability,Service disruption through excessive requests,Depends on source,H14 reachable services,Access to listening service; capacity limits unknown
+TH068,H14 fileserver,E,Authorization,Potential authorization violation associated with CVE-2017-7494 on smb,corp-lan -> server-lan,CVE-2017-7494,"Service reachable from H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH069,H14 store: shared-documents,I,Confidentiality,Unauthorized reading of shared-documents,No,H14 data_assets,Host or data-store access with sufficient privileges
+TH070,H14 store: shared-documents,T,Integrity,Unauthorized modification of shared-documents,No,H14 data_assets,Host or data-store access with sufficient privileges
+TH071,H14 store: shared-documents,D,Availability,Loss of access of shared-documents,No,H14 data_assets,Host or data-store access with sufficient privileges
+TH072,H15 wiki,D,Availability,Service disruption through excessive requests,Depends on source,H15 reachable services,Access to listening service; capacity limits unknown
+TH073,H15 wiki,E,Authorization,Potential authorization violation associated with CVE-2022-26134 on http,corp-lan -> server-lan; dmz -> server-lan,CVE-2022-26134,"Service reachable from H06, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH074,H15 store: internal-docs,I,Confidentiality,Unauthorized reading of internal-docs,No,H15 data_assets,Host or data-store access with sufficient privileges
+TH075,H15 store: internal-docs,T,Integrity,Unauthorized modification of internal-docs,No,H15 data_assets,Host or data-store access with sufficient privileges
+TH076,H15 store: internal-docs,D,Availability,Loss of access of internal-docs,No,H15 data_assets,Host or data-store access with sufficient privileges
+TH077,H16 gitlab,D,Availability,Service disruption through excessive requests,Depends on source,H16 reachable services,Access to listening service; capacity limits unknown
+TH078,H16 gitlab,E,Authorization,Potential authorization violation associated with CVE-2021-22205 on https,corp-lan -> server-lan; dev-lan -> server-lan; mgmt -> server-lan,CVE-2021-22205,"Service reachable from H07, H08, H09, H10, H11, H12, H23, H24, H25, H26, H27; exploit prerequisites require validation"
+TH079,H16 store: source-code,I,Confidentiality,Unauthorized reading of source-code,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH080,H16 store: source-code,T,Integrity,Unauthorized modification of source-code,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH081,H16 store: source-code,D,Availability,Loss of access of source-code,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH082,H16 store: deploy-keys,I,Confidentiality,Unauthorized reading of deploy-keys,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH083,H16 store: deploy-keys,T,Integrity,Unauthorized modification of deploy-keys,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH084,H16 store: deploy-keys,D,Availability,Loss of access of deploy-keys,No,H16 data_assets,Host or data-store access with sufficient privileges
+TH085,H17 app-server,D,Availability,Service disruption through excessive requests,Depends on source,H17 reachable services,Access to listening service; capacity limits unknown
+TH086,H17 app-server,E,Authorization,Potential authorization violation associated with CVE-2017-5638 on http,corp-lan -> server-lan; dmz -> server-lan,CVE-2017-5638,"Service reachable from H01, H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH087,H17 store: session-data,I,Confidentiality,Unauthorized reading of session-data,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH088,H17 store: session-data,T,Integrity,Unauthorized modification of session-data,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH089,H17 store: session-data,D,Availability,Loss of access of session-data,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH090,H17 store: db-credentials,I,Confidentiality,Unauthorized reading of db-credentials,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH091,H17 store: db-credentials,T,Integrity,Unauthorized modification of db-credentials,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH092,H17 store: db-credentials,D,Availability,Loss of access of db-credentials,No,H17 data_assets,Host or data-store access with sufficient privileges
+TH093,H18 backup,D,Availability,Service disruption through excessive requests,Depends on source,H18 reachable services,Access to listening service; capacity limits unknown
+TH094,H18 backup,T,Integrity,Potential integrity violation associated with CVE-2022-0847 on kernel,No,CVE-2022-0847,Local foothold required
+TH095,H18 store: db-backups,I,Confidentiality,Unauthorized reading of db-backups,No,H18 data_assets,Host or data-store access with sufficient privileges
+TH096,H18 store: db-backups,T,Integrity,Unauthorized modification of db-backups,No,H18 data_assets,Host or data-store access with sufficient privileges
+TH097,H18 store: db-backups,D,Availability,Loss of access of db-backups,No,H18 data_assets,Host or data-store access with sufficient privileges
+TH098,H19 log-server,D,Availability,Service disruption through excessive requests,Depends on source,H19 reachable services,Access to listening service; capacity limits unknown
+TH099,H19 log-server,E,Authorization,Potential authorization violation associated with CVE-2021-44228 on logstash,No,CVE-2021-44228,"Service reachable from H13, H14, H15, H16, H17, H18; exploit prerequisites require validation"
+TH100,H19 store: audit-logs,I,Confidentiality,Unauthorized reading of audit-logs,No,H19 data_assets,Host or data-store access with sufficient privileges
+TH101,H19 store: audit-logs,T,Integrity,Unauthorized modification of audit-logs,No,H19 data_assets,Host or data-store access with sufficient privileges
+TH102,H19 store: audit-logs,D,Availability,Loss of access of audit-logs,No,H19 data_assets,Host or data-store access with sufficient privileges
+TH103,H19 store: audit-logs,R,Accountability,Deletion or alteration of audit evidence,No,H19 audit-logs,Write access to logs; independent retention unknown
+TH104,H20 db-customers,D,Availability,Service disruption through excessive requests,Depends on source,H20 reachable services,Access to listening service; capacity limits unknown
+TH105,H20 db-customers,S,Authentication,Potential authentication violation associated with CVE-2012-2122 on mysql,dmz -> db-zone; mgmt -> db-zone; server-lan -> db-zone,CVE-2012-2122,"Service reachable from H01, H17, H26, H27; exploit prerequisites require validation"
+TH106,H20 db-customers,E,Authorization,Potential authorization violation associated with CVE-2016-5195 on kernel,No,CVE-2016-5195,Local foothold required
+TH107,H20 store: customer-pii,I,Confidentiality,Unauthorized reading of customer-pii,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH108,H20 store: customer-pii,T,Integrity,Unauthorized modification of customer-pii,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH109,H20 store: customer-pii,D,Availability,Loss of access of customer-pii,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH110,H20 store: payment-tokens,I,Confidentiality,Unauthorized reading of payment-tokens,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH111,H20 store: payment-tokens,T,Integrity,Unauthorized modification of payment-tokens,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH112,H20 store: payment-tokens,D,Availability,Loss of access of payment-tokens,No,H20 data_assets,Host or data-store access with sufficient privileges
+TH113,H21 db-finance,D,Availability,Service disruption through excessive requests,Depends on source,H21 reachable services,Access to listening service; capacity limits unknown
+TH114,H21 db-finance,E,Authorization,Potential authorization violation associated with CVE-2021-4034 on polkit,No,CVE-2021-4034,Local foothold required
+TH115,H21 store: ledger,I,Confidentiality,Unauthorized reading of ledger,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH116,H21 store: ledger,T,Integrity,Unauthorized modification of ledger,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH117,H21 store: ledger,D,Availability,Loss of access of ledger,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH118,H21 store: payroll,I,Confidentiality,Unauthorized reading of payroll,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH119,H21 store: payroll,T,Integrity,Unauthorized modification of payroll,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH120,H21 store: payroll,D,Availability,Loss of access of payroll,No,H21 data_assets,Host or data-store access with sufficient privileges
+TH121,H22 db-hr,D,Availability,Service disruption through excessive requests,Depends on source,H22 reachable services,Access to listening service; capacity limits unknown
+TH122,H22 store: hr-records,I,Confidentiality,Unauthorized reading of hr-records,No,H22 data_assets,Host or data-store access with sufficient privileges
+TH123,H22 store: hr-records,T,Integrity,Unauthorized modification of hr-records,No,H22 data_assets,Host or data-store access with sufficient privileges
+TH124,H22 store: hr-records,D,Availability,Loss of access of hr-records,No,H22 data_assets,Host or data-store access with sufficient privileges
+TH125,H23 store: source-checkouts,I,Confidentiality,Unauthorized reading of source-checkouts,No,H23 data_assets,Host or data-store access with sufficient privileges
+TH126,H23 store: source-checkouts,T,Integrity,Unauthorized modification of source-checkouts,No,H23 data_assets,Host or data-store access with sufficient privileges
+TH127,H23 store: source-checkouts,D,Availability,Loss of access of source-checkouts,No,H23 data_assets,Host or data-store access with sufficient privileges
+TH128,H24 store: test-data,I,Confidentiality,Unauthorized reading of test-data,No,H24 data_assets,Host or data-store access with sufficient privileges
+TH129,H24 store: test-data,T,Integrity,Unauthorized modification of test-data,No,H24 data_assets,Host or data-store access with sufficient privileges
+TH130,H24 store: test-data,D,Availability,Loss of access of test-data,No,H24 data_assets,Host or data-store access with sufficient privileges
+TH131,H25 ci-runner,D,Availability,Service disruption through excessive requests,Depends on source,H25 reachable services,Access to listening service; capacity limits unknown
+TH132,H25 ci-runner,E,Authorization,Potential authorization violation associated with CVE-2021-3156 on sudo,No,CVE-2021-3156,Local foothold required
+TH133,H25 store: deploy-keys,I,Confidentiality,Unauthorized reading of deploy-keys,No,H25 data_assets,Host or data-store access with sufficient privileges
+TH134,H25 store: deploy-keys,T,Integrity,Unauthorized modification of deploy-keys,No,H25 data_assets,Host or data-store access with sufficient privileges
+TH135,H25 store: deploy-keys,D,Availability,Loss of access of deploy-keys,No,H25 data_assets,Host or data-store access with sufficient privileges
+TH136,H26 jump-host,D,Availability,Service disruption through excessive requests,Depends on source,H26 reachable services,Access to listening service; capacity limits unknown
+TH137,H26 jump-host,I,Confidentiality,Potential confidentiality violation associated with CVE-2018-15473 on ssh,corp-lan -> mgmt,CVE-2018-15473,"Service reachable from H07, H08, H09, H10, H11, H12; exploit prerequisites require validation"
+TH138,H26 jump-host,S,Authentication,"SSH password authentication enabled, no lockout",corp-lan -> mgmt,MC2,"Access from H07, H08, H09, H10, H11, H12"
+TH139,H26 store: ssh-keys,I,Confidentiality,Unauthorized reading of ssh-keys,No,H26 data_assets,Host or data-store access with sufficient privileges
+TH140,H26 store: ssh-keys,T,Integrity,Unauthorized modification of ssh-keys,No,H26 data_assets,Host or data-store access with sufficient privileges
+TH141,H26 store: ssh-keys,D,Availability,Loss of access of ssh-keys,No,H26 data_assets,Host or data-store access with sufficient privileges
+TH142,H27 monitoring,D,Availability,Service disruption through excessive requests,Depends on source,H27 reachable services,Access to listening service; capacity limits unknown
+TH143,H27 monitoring,I,Confidentiality,Potential confidentiality violation associated with CVE-2021-43798 on http,server-lan -> mgmt,CVE-2021-43798,"Service reachable from H13, H14, H15, H16, H17, H18, H19; exploit prerequisites require validation"
+TH144,H27 store: dashboards,I,Confidentiality,Unauthorized reading of dashboards,No,H27 data_assets,Host or data-store access with sufficient privileges
+TH145,H27 store: dashboards,T,Integrity,Unauthorized modification of dashboards,No,H27 data_assets,Host or data-store access with sufficient privileges
+TH146,H27 store: dashboards,D,Availability,Loss of access of dashboards,No,H27 data_assets,Host or data-store access with sufficient privileges
+TH147,F1 ext-customer -> H01,D,Availability,Interruption of orders transfer,internet -> dmz,F1,Ability to disrupt endpoint or network path
+TH148,ext-customer,S,Authentication,Impersonation of external entity in orders exchange,internet -> dmz,F1,Ability to defeat or misuse identity checks; authentication details unknown
+TH149,ext-customer,R,Accountability,Dispute of submitted orders,internet -> dmz,F1,Insufficient transaction evidence; logging details unknown
+TH150,F2 H01 -> H17,D,Availability,Interruption of order-requests transfer,dmz -> server-lan,F2,Ability to disrupt endpoint or network path
+TH151,F2 H01 -> H17,I,Confidentiality,Interception of order-requests over HTTP,dmz -> server-lan,F2,On-path access; no additional encryption declared
+TH152,F2 H01 -> H17,T,Integrity,Modification of order-requests over HTTP,dmz -> server-lan,F2,On-path access; no additional encryption declared
+TH153,F3 H17 -> H20,D,Availability,Interruption of customer-records transfer,server-lan -> db-zone,F3,Ability to disrupt endpoint or network path
+TH154,F4 H17 -> H21,D,Availability,Interruption of invoices transfer,server-lan -> db-zone,F4,Ability to disrupt endpoint or network path
+TH155,F8 ext-partner -> H05,D,Availability,Interruption of partner-files transfer,internet -> dmz,F8,Ability to disrupt endpoint or network path
+TH156,F8 ext-partner -> H05,I,Confidentiality,Interception of partner-files over FTP,internet -> dmz,F8,On-path access; no additional encryption declared
+TH157,F8 ext-partner -> H05,T,Integrity,Modification of partner-files over FTP,internet -> dmz,F8,On-path access; no additional encryption declared
+TH158,ext-partner,S,Authentication,Impersonation of external entity in partner-files exchange,internet -> dmz,F8,Ability to defeat or misuse identity checks; authentication details unknown
+TH159,ext-partner,R,Accountability,Dispute of submitted partner-files,internet -> dmz,F8,Insufficient transaction evidence; logging details unknown
+TH160,F9 ext-employee -> H04,D,Availability,Interruption of vpn-session transfer,internet -> dmz,F9,Ability to disrupt endpoint or network path
+TH161,ext-employee,S,Authentication,Impersonation of external entity in vpn-session exchange,internet -> dmz,F9,Ability to defeat or misuse identity checks; authentication details unknown
+TH162,ext-employee,R,Accountability,Dispute of submitted vpn-session,internet -> dmz,F9,Insufficient transaction evidence; logging details unknown
+TH163,F10 H19 -> H27,D,Availability,Interruption of metrics transfer,server-lan -> mgmt,F10,Ability to disrupt endpoint or network path
+TH164,F10 H19 -> H27,I,Confidentiality,Interception of metrics over HTTP,server-lan -> mgmt,F10,On-path access; no additional encryption declared
+TH165,F10 H19 -> H27,T,Integrity,Modification of metrics over HTTP,server-lan -> mgmt,F10,On-path access; no additional encryption declared

@@ -1,0 +1,23 @@
+cve,status,reason
+CVE-2011-2523,unmapped,No ATT&CK cross-reference
+CVE-2012-2122,mapped,
+CVE-2016-5195,unmapped,No ATT&CK cross-reference
+CVE-2017-0144,unmapped,No specific CWE in NVD
+CVE-2017-5638,unmapped,No direct CAPEC related weakness
+CVE-2017-7494,mapped,
+CVE-2018-15473,unmapped,No ATT&CK cross-reference
+CVE-2018-7600,mapped,
+CVE-2019-0708,unmapped,No direct CAPEC related weakness
+CVE-2019-11510,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'; No ATT&CK cross-reference
+CVE-2020-1472,unmapped,No specific CWE in NVD
+CVE-2021-22205,mapped,
+CVE-2021-26855,unmapped,No ATT&CK cross-reference
+CVE-2021-3156,unmapped,No direct CAPEC related weakness
+CVE-2021-34527,unmapped,No specific CWE in NVD
+CVE-2021-4034,unmapped,No ATT&CK cross-reference; No direct CAPEC related weakness
+CVE-2021-41773,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'; No ATT&CK cross-reference
+CVE-2021-43798,unmapped,Invalid or missing ATT&CK Entry_ID: 'T'; No ATT&CK cross-reference
+CVE-2021-44228,mapped,
+CVE-2022-0847,unmapped,No ATT&CK cross-reference
+CVE-2022-22965,mapped,
+CVE-2022-26134,unmapped,No direct CAPEC related weakness

@@ -1,0 +1,11 @@
+id,source,destination,protocol,data
+F1,ext-customer,H01,HTTPS,orders
+F2,H01,H17,HTTP,order-requests
+F3,H17,H20,MySQL,customer-records
+F4,H17,H21,PostgreSQL,invoices
+F5,H18,H20,SSH,db-backup
+F6,H18,H21,SSH,db-backup
+F7,H18,H22,SSH,db-backup
+F8,ext-partner,H05,FTP,partner-files
+F9,ext-employee,H04,HTTPS,vpn-session
+F10,H19,H27,HTTP,metrics
